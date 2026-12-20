@@ -1,0 +1,16 @@
+# Database & student data (never push real student records to GitHub)
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+
+# Secrets & credentials
+.streamlit/secrets.toml
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
