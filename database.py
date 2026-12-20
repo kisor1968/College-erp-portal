@@ -135,7 +135,7 @@ def init_db():
         ]
         for u, p, dept, role, ts in defaults:
             cur.execute(
-                "INSERT INTO users (username, password_hash, department, role, created_at) VALUES (?, ?, ?, ?, ?)",
+                "INSERT OR IGNORE INTO users (username, password_hash, department, role, created_at) VALUES (?, ?, ?, ?, ?)",
                 (u, hash_password(p), dept, role, ts),
             )
 
